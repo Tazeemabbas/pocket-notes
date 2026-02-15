@@ -1,0 +1,32 @@
+/* reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* base body styles */
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #dae5f5;
+  scrollbar-gutter: stable; 
+}
+
+
+/* make full app take 100% height */
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;      
+  scroll-behavior: smooth; 
+}
+
+
+/* text selection color */
+::selection {
+  background: #16008b;
+  color: white;
+}

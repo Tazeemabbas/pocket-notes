@@ -1,0 +1,84 @@
+/* full screen wrapper */
+.container {
+  height: 100%;
+  width: 100%;
+  background: #DAE5F5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* center content block */
+.content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* main illustration */
+.image {
+  width: 626px;
+  display: block;
+  margin: 0 auto 24px;
+}
+
+/* heading */
+.title {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* description text */
+.desc {
+  font-size: 22px;
+  color: #292929;
+  line-height: 1.5;
+}
+
+/* bottom encrypted info */
+.footer {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 22px;
+  color: #292929;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* small lock icon */
+.lock {
+  width: 17px;
+}
+
+
+/* mobile */
+@media (max-width: 768px) {
+
+  .image {
+    width: 80%;
+    max-width: 320px;
+  }
+
+  .title {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .desc {
+    font-size: 16px;
+    padding: 0 20px;
+    text-align: center;
+  }
+
+  .footer {
+    font-size: 14px;
+  }
+
+}

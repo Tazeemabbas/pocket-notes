@@ -1,0 +1,204 @@
+/* modal box */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 740px;
+  padding: 40px;
+
+  background-color: white;
+  border-radius: 8px;
+
+  display: flex;
+  flex-direction: column;
+
+  z-index: 1001;
+}
+
+/* modal title */
+.modal h2 {
+  font-size: 29px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  letter-spacing: 0.035em;
+}
+
+/* input labels */
+.label {
+  display: block;
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  letter-spacing: 0.035em;
+}
+
+/* row with label + input */
+.inputRow {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+  margin-bottom: 20px;
+}
+
+/* text input */
+.input {
+  flex: 1;
+  padding: 12px 20px;
+  border: 1px solid #cccccc;
+  border-radius: 22px;
+  width: 100%;
+  font-size: 23px;
+  min-width: 0;
+}
+
+/* placeholder style */
+.input::placeholder {
+  color: #979797;
+  font-size: 23px;
+  letter-spacing: 0.035em;
+}
+
+/* color selector row */
+.colorRow {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  margin-top: 20px;
+}
+
+/* color label text */
+.colorLabel {
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: 0.035em;
+}
+
+/* colors container */
+.colors {
+  display: flex;
+  gap: 10px;
+}
+
+/* single color circle */
+.colorCircle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* preset colors */
+.color1 { background-color: #b38bfa; }
+.color2 { background-color: #ff79f2; }
+.color3 { background-color: #43e6fc; }
+.color4 { background-color: #f19576; }
+.color5 { background-color: #0047ff; }
+.color6 { background-color: #6691ff; }
+
+/* create button */
+.createButton {
+  width: 154px;
+  margin-top: 30px;
+  align-self: flex-end;
+
+  padding: 8px 28px;
+  border: none;
+  border-radius: 6px;
+
+  background-color: #16008b;
+  color: white;
+
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  letter-spacing: 0.035em;
+}
+
+/* dark overlay behind modal */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  background-color: rgba(0, 0, 0, 0.4);
+
+  z-index: 1000;
+}
+
+/* highlight selected color */
+.selected {
+  border: 1px solid black;
+}
+
+
+/* mobile */
+@media (max-width: 768px) {
+
+  .modal {
+    width: 284px;
+    max-width: 320px;
+    padding: 18px;
+  }
+
+  .modal h2 {
+    font-size: 19px;
+  }
+
+  .label,
+  .colorLabel {
+    width: 100px;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+
+  .inputRow {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .input {
+    width: auto;
+    font-size: 10px;
+    padding: 5px 10px;
+    flex: 1;
+  }
+
+  .input::placeholder {
+    font-size: 10px;
+  }
+
+  .colorRow {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .colorCircle {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+  }
+
+  .colors {
+    display: flex;
+    gap: 5px;
+  }
+
+  .createButton {
+    margin-top: 36px;
+    padding: 8px;
+    width: 186px;
+    font-size: 17px;
+    align-self: center;
+  }
+}

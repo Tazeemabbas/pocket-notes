@@ -1,0 +1,182 @@
+/* list container */
+.notesList {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* single note card */
+.noteItem {
+  background-color: white;
+  padding: 16px;
+  border-radius: 6px;
+
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.15);
+}
+
+/* note text */
+.noteText {
+  font-size: 18px;
+  margin-bottom: 10px;
+  letter-spacing: 0.035em;
+  word-break: break-word; /* wrap long words */
+}
+
+/* timestamp */
+.noteMeta {
+  font-size: 18px;
+  color: #353535;
+  font-weight: 500;
+  align-self: flex-end;
+  margin-top: 35px;
+  letter-spacing: 0.02em;
+}
+
+/* empty message */
+.noNotes {
+  font-size: 14px;
+  color: #666;
+}
+
+/* top row if actions used */
+.noteTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* delete button */
+.deleteBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  opacity: 0.6;
+}
+
+.deleteBtn:hover {
+  opacity: 1;
+}
+
+/* edit/delete icons */
+.noteActions {
+  display: flex;
+  gap: 8px;
+}
+
+/* small icon button */
+.iconBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  font-size: 16px;
+  padding: 4px 6px;
+
+  border-radius: 6px;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.iconBtn:hover {
+  background: #eef2ff;
+}
+
+.iconBtn:active {
+  transform: scale(0.95);
+}
+
+/* save/cancel buttons area */
+.editButtons {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+/* textarea for editing */
+.editBox {
+  width: 100%;
+  min-height: 200px;
+
+  padding: 10px 12px;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+
+  font-size: 14px;
+  line-height: 1.4;
+
+  resize: vertical;
+  outline: none;
+
+  font-family: inherit;
+}
+
+.editBox:focus {
+  border-color: #001f8b;
+  box-shadow: 0 0 0 2px rgba(0,31,139,0.1);
+}
+
+/* buttons inside edit area */
+.editButtons button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* save button */
+.editButtons button:first-child {
+  background-color: #001f8b;
+  color: white;
+}
+
+/* cancel button */
+.editButtons button:last-child {
+  background-color: #eee;
+}
+
+
+/* mobile adjustments */
+@media (max-width: 768px) {
+
+  .notesList {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .noteItem {
+    padding: 12px;
+  }
+
+  .noteText {
+    font-size: 13px;
+    margin-bottom: 6px;
+    letter-spacing: 0.035em;
+    line-height: 1.5;
+  }
+
+  .noteMeta {
+    font-size: 14px;
+    margin-top: 18px;
+  }
+
+  .iconBtn {
+    font-size: 14px;
+    padding: 3px 5px;
+  }
+
+  .editBox {
+    min-height: 120px;
+    font-size: 14px;
+  }
+
+  .editButtons button {
+    font-size: 12px;
+    padding: 5px 10px;
+  }
+
+}

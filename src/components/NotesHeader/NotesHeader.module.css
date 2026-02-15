@@ -1,0 +1,73 @@
+/* top header bar */
+.mainHeader {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 20px;
+
+  position: sticky;
+  top: 0;
+  z-index: 5;
+
+  background-color: #001f8b;
+  color: white;
+}
+
+/* avatar circle */
+.mainAvatar {
+  width: 69px;
+  height: 69px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+/* group name text */
+.mainTitle {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+/* hidden back button (shown on mobile) */
+.backBtn {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+
+/* mobile */
+@media (max-width: 768px) {
+
+  .mainHeader {
+    padding: 12px 14px;
+    gap: 8px;
+  }
+
+  .mainAvatar {
+    width: 48px;
+    height: 48px;
+    font-size: 17px;
+  }
+
+  .mainTitle {
+    font-size: 17px;
+  }
+
+  /* show back button on mobile */
+  .backBtn {
+    display: block;
+    font-size: 22px;
+    margin-right: 4px;
+  }
+
+}

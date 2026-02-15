@@ -1,0 +1,63 @@
+/* app container */
+.app {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #dae5f5;
+  overflow: hidden; 
+}
+
+/* main content on right */
+.main {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  flex: 1;
+  background-color: #dae5f5;
+  overflow-y: auto; 
+}
+
+/* placeholder text style */
+.placeholder {
+  padding: 20px;
+  font-size: 16px;
+  color: #666;
+}
+
+/* notes scroll area */
+.notesScroll {
+  flex: 1; 
+  overflow-y: auto; 
+}
+
+/* sidebar scrollbar */
+.sidebarContent::-webkit-scrollbar {
+  width: 8px;
+}
+
+.sidebarContent::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebarContent::-webkit-scrollbar-thumb {
+  background: #d1d1d1;
+  border-radius: 20px;
+}
+
+/* hover effect */
+.sidebarContent::-webkit-scrollbar-thumb:hover {
+  background: #b5b5b5;
+}
+
+/* mobile styles */
+@media (max-width: 768px) {
+  /* hide sidebar when group opened */
+  .groupOpen .sidebar {
+    display: none;
+  }
+
+  /* main takes full width */
+  .groupOpen .main {
+    width: 100%;
+  }
+}
